@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PULSE 01 BETA · Privacy notice</title>
+<style>
+body{margin:0;background:#121314;color:#e9e9e9;font:17px/1.65 system-ui,sans-serif}
+main{max-width:42rem;margin:auto;padding:clamp(24px,6vw,76px) 22px}
+main:before{content:"";display:block;background:#ff7900;width:50px;height:5px}
+h1,h2{line-height:1.2;letter-spacing:-.03em;color:white}
+h1{font-size:clamp(32px,5vw,46px);margin-bottom:10px}
+h1+p{margin-top:0;color:#b5b7bb;font-size:15px}
+h2{margin-top:2em;font-size:24px}li{margin:.6em 0}li::marker{color:#ff7900}ul{padding-left:1.3em}
+</style>
+<main>
+<h1>PULSE 01 BETA privacy notice</h1>
+<p>19 December 2026 · Forerunner 965 private test</p>
+<p>PULSE 01 BETA is a Garmin Connect IQ watch face. The developer operates no server for this watch face and receives no automatic analytics from it.</p>
+<h2>What stays on the watch</h2>
+<p>The face reads the clock, battery level, daily steps and step goal. Depending on the bottom field you choose, it can display a recent heart rate sample, distance, calories or Garmin weather information. The face does not send your health or activity readings to the air quality providers.</p>
+<p>The watch stores preferences and, if you enter one, your personal IQAir API key. Settings entered using Connect IQ are handled by Garmin for synchronization. A masked input is not a guarantee of encrypted storage. Do not share your key or screenshots showing it.</p>
+<h2>Optional air quality</h2>
+<p>Air quality starts off. Enabling it allows background requests using the location of the weather observation supplied by Garmin. The face does not start a separate GPS session.</p>
+<ul><li>IQAir receives that location rounded to two decimal places and your IQAir key to find a nearby city.</li><li>Open-Meteo receives the location rounded to one decimal place without your IQAir key.</li><li>Auto permits both services. It tries IQAir first when a key is available and can use Open-Meteo as a fallback. Compare once can request both services.</li></ul>
+<p>These HTTPS requests also expose ordinary connection information such as the network IP address to the receiving service. Each provider handles its own requests. The watch stores a coarse area reference, air quality values, provider, timestamps, diagnostic status and, where available, city and comparison results. The face stops displaying readings after two hours or when the area no longer matches. This display limit does not guarantee immediate deletion of all stored metadata.</p>
+<h2>Your controls</h2>
+<p>Turn off AQI on the phone to stop requests and clear air quality records while keeping the key. To delete the key too, use Off + clear on the watch. Remove key deletes just the credential and resets affected AQI data. The USB log switch controls diagnostic output. Where device logging is enabled, records may include times, AQI values, request outcomes and key availability. They exclude the key itself, city names, coordinates and health readings. Turning logging off does not erase previous logs. Clear any diagnostic files you created separately.</p>
+<p>For questions or requests, use Contact Developer on the PULSE 01 BETA listing. Please omit API keys and precise locations.</p>
+</main></html>
